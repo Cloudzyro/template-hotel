@@ -17,7 +17,7 @@ const others = rooms.filter((r) => r.slug !== room.slug).slice(0, 2);
 const total = room.gallery.length;
 ---
 
-<Base title={room.name} description={`${room.name} at ${site.name}: ${room.summary} ${room.size}, ${room.beds}, sleeps ${room.sleeps}. From $${room.rateFrom} a night.`}>
+<Base title={room.name} description={`${room.name} at ${site.name}: ${room.summary} ${room.size}, ${room.beds}, sleeps ${room.sleeps}. From £${room.rateFrom} a night.`}>
   <div class="wrap crumbs"><a href="/rooms/">Rooms</a> <span aria-hidden="true">/</span> <span>{room.name}</span></div>
 
   <section class="wrap gallery" aria-roledescription="carousel" aria-label={`${room.name} pictures`} data-gallery>
@@ -81,7 +81,7 @@ const total = room.gallery.length;
       </ul>
     </div>
     <aside class="side">
-      <p class="rate"><span class="num">${room.rateFrom}</span> a night</p>
+      <p class="rate"><span class="num">£{room.rateFrom}</span> a night</p>
       <p class="rate-note">From, for two guests, with breakfast. Check-in {site.checkIn}, check-out {site.checkOut}.</p>
       <BookingWidget compact room={room.slug} />
     </aside>

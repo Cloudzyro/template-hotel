@@ -19,7 +19,7 @@ const { room, large = false } = Astro.props;
       <span class="key">Room {room.number}</span>
     </div>
     <p class="summary">{room.summary}</p>
-    <p class="meta num">{room.beds} · Sleeps {room.sleeps} · {room.size} · From ${room.rateFrom} a night</p>
+    <p class="meta num">{room.beds} · Sleeps {room.sleeps} · {room.size} · From £{room.rateFrom} a night</p>
   </div>
 </article>
 

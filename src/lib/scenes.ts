@@ -292,13 +292,13 @@ export function mapScene(): string {
     <circle cx="470" cy="352" r="4" fill="#646b66"/>
     <circle cx="732" cy="378" r="4" fill="#646b66"/>
     <g font-family="Hanken Grotesk Variable, system-ui, sans-serif" font-size="15" fill="#4c534e">
-      <text x="168" y="40">Route 129 from Wexham</text>
-      <text x="16" y="80">Route 1</text>
-      <text x="380" y="346">Fish co-op</text>
+      <text x="168" y="40">B1155 from Saxby</text>
+      <text x="16" y="80">A149</text>
+      <text x="380" y="346">Fish shed</text>
       <text x="420" y="556" fill="#1d221f" font-weight="500">Saltmarsh House</text>
-      <text x="516" y="418" font-size="13">Calder marsh</text>
-      <text x="676" y="430" font-size="13">Pemmet Island light</text>
-      <text x="640" y="230" font-size="13">Calder Channel</text>
+      <text x="516" y="418" font-size="13">Coldham marsh</text>
+      <text x="676" y="430" font-size="13">Holm Spit light</text>
+      <text x="640" y="230" font-size="13">Coldham Creek</text>
       <text x="380" y="300" font-size="13">Heron Lane</text>
     </g>`;
 }

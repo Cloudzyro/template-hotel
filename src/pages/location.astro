@@ -6,12 +6,12 @@ import { site } from "../data/site";
 const { location } = site;
 ---
 
-<Base title="Getting here" description={`How to reach ${site.name} at Calder Point by car, train and bus, air or boat, and what's nearby.`}>
+<Base title="Getting here" description={`How to reach ${site.name} at Coldham Staithe by car, train and bus, air or boat, and what's nearby.`}>
   <PageHead title="Getting here" intro={location.intro} />
 
   <section class="wrap layout">
     <div class="frame map">
-      <svg viewBox="0 0 800 600" role="img" aria-label="Map of the Calder peninsula: Route 129 runs south from Wexham to the fish co-op, and Heron Lane leads to Saltmarsh House at the edge of the marsh">
+      <svg viewBox="0 0 800 600" role="img" aria-label="Map of the Coldham marshes: the B1155 runs north from Saxby to the fish shed, and Heron Lane leads to Saltmarsh House at the edge of the marsh">
         <Fragment set:html={mapScene()} />
       </svg>
     </div>

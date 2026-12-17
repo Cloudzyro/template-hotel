@@ -5,7 +5,7 @@ import { site } from "../data/site";
 const { dining } = site;
 ---
 
-<Base title="Dining" description={`${dining.name} at ${site.name}: breakfast for guests, dinner for everyone, cooked over a wood grill with fish from Calder Point.`}>
+<Base title="Dining" description={`${dining.name} at ${site.name}: breakfast for guests, dinner for everyone, cooked over a wood grill with fish from Coldham Staithe.`}>
   <PageHead title={dining.name} intro={dining.intro} />
 
   <section class="wrap hours-wrap">
@@ -41,7 +41,7 @@ const { dining } = site;
                   <p class="dish">{item.name}</p>
                   <p class="detail">{item.detail}</p>
                 </div>
-                <p class="price num">${item.price}</p>
+                <p class="price num">£{item.price}</p>
               </li>
             ))}
           </ul>

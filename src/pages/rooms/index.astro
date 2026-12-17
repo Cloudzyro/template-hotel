@@ -5,10 +5,10 @@ import RoomCard from "../../components/RoomCard.astro";
 import { rooms } from "../../data/site";
 ---
 
-<Base title="Rooms" description="Fourteen rooms at Saltmarsh House: marsh and harbor rooms, a loft suite, a step-free garden room and the boathouse on the dock.">
+<Base title="Rooms" description="Fourteen rooms at Saltmarsh House: marsh and harbour rooms, a loft suite, a step-free garden room and the boathouse on the staithe.">
   <PageHead
     title="Rooms"
-    intro="Fourteen rooms in five kinds, from a queen over the reeds to the boathouse on the dock. Every rate includes breakfast in the Long Room."
+    intro="Fourteen rooms in five kinds, from a double over the reeds to the boathouse on the staithe. Every rate includes breakfast in the Long Room."
   />
   <div class="wrap list">
     {rooms.map((room, i) => <RoomCard room={room} large={i === 0} />)}
